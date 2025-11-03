@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.cardLeitura1{
+        max-height: 160px;
+}
+.caixaCard{
+    padding: 7px;
+}
+
+.containerL{
+
+}
+
+
+</style>
+</head>
+<body>
+    <script src="./lets.js"></script>
+    <script src="./componentes.js"></script>
+
+    
+    <script>
+
+        let testCard = [
+        new card('01','O Mago','promete o domínio dos obstáculos materiais, novas relações sociais, iniciativas favoráveis, o surgimento de amigos fieis que ajudam o desenvolvimento de projetos e amigos ciumentos que obstaculizam',
+            '01-Omago',1, 0, `fundo${Math.floor(Math.random() * qf)}`),
+    new card('02','A Sacerdotisa','Atrações e repulsões, perdas e ganhos, subidas e descidas. Inspirações favoráveis à iniciativa e a secreta oposição de terceiros para levar o iniciado a bom fim',
+            '02-Asacerdotisa',2, 0,`fundo${Math.floor(Math.random() * qf)}`),
+    new card('03','A Imperatriz','Multiplicação de bens materiais, prosperidade nos negócios, abundância, riqueza, êxito. Obstáculos a vencer e satisfações à medida que se vai vencendo',
+            '03-Aimperatriz',3, 0,`fundo${Math.floor(Math.random() * qf)}`)
+        ];
+
+        let testCard2 = [
+        new card('04','O Imperador','promete logros materiais, bases para mais altas empresas, resultados favoráveis no esforço investido e condições penosas para lográ-los. As amizades são simultaneamente ajuda e obstáculo. A sorte é propícia e adversa ao mesmo tempo',
+            '04-Oimperador',4, 0,`fundo${Math.floor(Math.random() * qf)}`),
+    new card('05','O Hierarca','Liberdade e restrições, novas experiências, aquisição de ensinamentos proveitosos, amores e namoriscos, viagens de prosperidade malograda. Amigos propícios e amigos de sinistro augúrio. Seres e coisas que vem e vão, os primeiros para ir, os segundos para regressar',
+            '05-Ohierarca',5, 0,`fundo${Math.floor(Math.random() * qf)}`),
+    new card('06','A Indecisão','Privilégios e deveres nas relações dos sexos. Antagonismo de forças. Separações e Divórcios. Posse do que se persegue e ardentes desejos que se cumprem, uns que se satisfazem e outros que defraudam',
+            '06-Aindecisao',6, 0,`fundo${Math.floor(Math.random() * qf)}`)
+        ]
+
+        let testCard3 = [
+        new card('07','O Triunfo','promete poder magnético, intelecção correta, (união do intelecto e da intuição), justiça e reparações, honra e desonra; foi conseguido o que se perseguiu com empenho, satisfações e contrariedades.',
+            '07-Otriunfo',7, 0,`fundo${Math.floor(Math.random() * qf)}`),
+    new card('08','A Justiça','promete retribuições, castigos e recompensas, gratidão e Ingratidão, compensação por serviços prestados',
+            '08-Ajustica',8, 0,`fundo${Math.floor(Math.random() * qf)}`),
+    new card('09','O Eremita','promete a ciência para que se faça descobrimentos; ordem ao realizá-los e cautela para servir-se deles. Associações novas e propícias. Amigos que ajudam e amigos que obstaculizam. Luz da razão e luz da intuição; a primeira para o imediato e a segunda para o que virá a ser',
+            '09-Oeremita',9, 0,`fundo${Math.floor(Math.random() * qf)}`)
+        ]
+
+
+        
+        
+
+
+        //Criação dos elementos;
+      async  function criarElementos(){
+
+            function step1() {
+
+        let makeContainer = document.createElement("div");//ContainerPai
+        makeContainer.className = 'containerL';
+        
+        let makeTitulo1 = document.createElement("div");///////////
+        makeTitulo1.className = 'topotitle';////////////////DIV PARA O H1
+        let makeH1 = document.createElement("h1");/////////// ELEMENTO H1
+        makeH1.innerHTML = 'INTERPRETAÇÃO DAS CARTAS';///////
+        const comment1 = document.createComment("Título príncipal");
+        
+        let makeDivInner = document.createElement("div");///////////
+        makeDivInner.className = 'inner';////////////////
+
+        let makeDivFuturo = document.createElement("div");///////////
+        makeDivFuturo.className = 'futuroL';////////////////
+        const comment2 = document.createComment("Leitura para o futuro");
+        let makeH2 = document.createElement("h2");
+        makeH2.className = 'nameCards';/////////////////Nome das cartas
+        
+        let makeDivCards = document.createElement("div");////////
+        makeDivCards.className = 'cards';////////////////////////////////
+
+        document.body.appendChild(makeContainer);//1
+        document.body.appendChild(makeTitulo1);//2
+        makeTitulo1.appendChild(makeH1),makeTitulo1.appendChild(comment1);//3
+        makeTitulo1.appendChild(makeDivInner);//4
+        makeDivInner.appendChild(makeDivFuturo),makeDivFuturo.appendChild(comment2);//5
+        makeDivFuturo.appendChild(makeH2);//6
+        makeDivFuturo.appendChild(makeDivCards);
+
+        let futuroCartas = document.querySelector('.futuroL');
+
+        makeH2.textContent = `Suas cartas para o futuro foram ${testCard[0].name}, ${testCard[1].name} e ${testCard[2].name}`;
+
+
+      //  let cardPlace1 = document.querySelector('.cards');
+        
+       // futuroCartas.textContent = `${testCard[0].name}, ${testCard[1].name} e ${testCard[2].name}`;
+
+        for(let indx of testCard){
+
+        let criarDivs = document.createElement("div");
+        criarDivs.className = "caixaCard";
+
+        let criarImgCard = document.createElement("img");
+        criarImgCard.className = 'cardLeitura1';
+        criarImgCard.src = `./Imagens/${indx.image}.jpg`;
+
+        criarDivs.appendChild(criarImgCard);
+        makeDivCards.appendChild(criarDivs)
+       
+
+}
+
+
+
+            }
+            step1();
+
+
+
+
+        }
+        criarElementos()
+        
+        
+  
+
+
+
+    </script>
+
+</body>
+</html>

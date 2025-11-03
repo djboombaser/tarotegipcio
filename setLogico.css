@@ -1,0 +1,269 @@
+body, html{
+    margin: 0 auto;
+    height: 100vh;
+    width: 100%;
+    background-image: url(./background.png);
+    background-size: cover;
+    background-position: center center;
+
+
+}
+
+footer{
+    background: red;
+    height: 100px;
+    width: 100%;
+}
+
+.bannerintro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100%;
+    background: #EAE6B6;
+}
+
+.logomenu{
+    width: 110,39px;
+    height: 100px;
+}
+.divSig{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 60px;
+    background-color: black;
+}
+
+.container-geral{
+
+    
+    align-items: center;
+    justify-content: center   ;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+
+}
+.adicional{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 77px;
+    width: 100%;
+    color: aliceblue;
+    background-color: brown;
+}
+.DeckCase{
+    display: flex;
+    width: 100%;
+    height: max-content;
+ 
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: center;
+    justify-content: center;
+
+   
+}
+.cardPlace{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 98vw;
+    margin-left: 11%;
+    margin-right: auto;
+    margin-top: 50px;
+
+}
+
+.imagemdacarta{
+    
+    display: flex;
+    width: 90%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.itemIMGchildren{
+  display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+    	
+    
+}
+
+.imgCard{
+
+    max-height: 117px;
+
+	filter:grayscale(70%) ;
+
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+	border-radius: 10px;
+    transition: 0.3s;
+
+
+}
+.imgCard:hover{
+
+	animation: linear 0.2s;
+    /*border-radius: 20px;*/
+	filter:grayscale(0) ;
+	z-index: 100;
+  /*  padding-left: 60px;
+    padding-right: 60px;*/
+	scale: 120%;
+	margin-top: 10px;
+	height: 350px;
+	width: auto;
+ 
+}
+
+.imgCardJunto{
+
+    max-height: 117px;
+    margin-left: -60px;
+	filter:grayscale(70%) ;
+
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+	border-radius: 10px;
+    transition: 0.3s;
+
+}
+.imgCardJunto:hover{
+
+	animation: linear 0.2s;
+    /*border-radius: 20px;*/
+	filter:grayscale(0) ;
+	z-index: 100;
+  /*  padding-left: 60px;
+    padding-right: 60px;*/
+	scale: 120%;
+	margin-top: 10px;
+	height: 350px;
+	width: auto;
+ 
+}
+
+
+
+.Titulo{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    height: 77px;
+    width: 100%;
+background-color: blue;
+color: aliceblue;
+
+}
+
+.gridArcMenor{
+    display: flex;
+    background-color: aliceblue;
+    width: 100%;
+    height: 300px;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    background: navajowhite;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.nameCards{
+    width: 80%;
+    text-align: center;
+}
+.imgExterno{
+    padding: 10px;
+    float: left;
+}
+.cardLeitura1{
+        max-height: 284px;
+        border-radius: 9px;;
+}
+.cardLeitura2{
+    max-height: 250px;
+    float: left;
+    padding: 10px;
+    border-radius: 18px;
+}
+.caixaCard{
+    padding: 7px;
+}
+.caixaCardFlex{
+    display: flex;
+    padding: 7px;
+}
+.grid50{
+    display: flex;
+    padding: 20px;
+    width: 50%;
+    background-color: blueviolet;
+
+}
+.containerL{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.topotitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*flex-direction: column;*/
+
+}
+
+.futuroL{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: burlywood;
+
+}
+
+.ttt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: oldlace;
+    width: 100%;
+    font-size: 30px;
+}
+
+.interpretacao{
+    width: 80%;
+ 
+    padding: 10px;
+}
+
+.Lpt1{
+    display: inline;
+    
+}
+
+.inner{
+  
+}
